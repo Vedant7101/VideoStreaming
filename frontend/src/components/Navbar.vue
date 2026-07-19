@@ -2,6 +2,7 @@
   <nav class="navbar">
     <!-- LEFT: BRANDING LOGO -->
     <div class="nav-left">
+      <i class="ti ti-video logo-icon"></i>
       <a href="#" class="logo">L U M I <span>È</span> R E</a>
     </div>
 
@@ -95,7 +96,13 @@ const onSearch = () => {
   align-items: center;
 }
 
+.logo-icon {
+  font-size: 48px;
+  color: var(--accent-gold);
+}
+
 .logo {
+  margin-left: 12px;
   font-family: "Cinzel", serif;
   font-size: 1.8rem;
   letter-spacing: 0.4rem;
@@ -235,8 +242,11 @@ const onSearch = () => {
   .search-container {
     max-width: 100%;
   }
+  .logo-icon {
+    font-size: 28px;
+  }
   .logo {
-    font-size: 1.3rem;
+    font-size: 1rem;
     letter-spacing: 0.15rem;
   }
   .watchlist-label {
