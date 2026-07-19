@@ -1,0 +1,28 @@
+:root {
+  --bg-color: #0a0a0a;
+  --accent-gold: #c5a880;
+  --text-main: #ffffff;
+  --text-muted: #a0a0a0;
+  --card-bg: #121212;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  overflow-x: hidden;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Example of custom styling */
+.ti {
+  font-size: 24px; /* Changes the size */
+  stroke-width: 2; /* Adjusts the thickness (values 1 to 3 usually work best) */
+}
